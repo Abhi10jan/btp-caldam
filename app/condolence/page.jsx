@@ -41,7 +41,7 @@ const CondolenceMeeting = () => {
                 </div>
                 <main className="mt-8 px-4 sm:px-8">
                     <p className="text-gray-700 leading-relaxed mb-4 text-base md:text-lg">
-                        A condolence meeting will be held at PSG College of Technology, Coimbatore. The meeting is scheduled
+                        A condolence meeting will be held at The LNM Institue Of Technology, Coimbatore. The meeting is scheduled
                         during CALDAM 2025, on February 13, 2025, at 6:45 PM.
                     </p>
                     <p className="text-gray-700 leading-relaxed mb-4 text-base md:text-lg">

@@ -9,7 +9,7 @@ export default function AboutCbe() {
         <TextContraction
           contentStart={`Coimbatore, dubbed the "Manchester of South India," seamlessly blends
         tradition with innovation in a dynamic urban landscape. Renowned for its
-        textile industry and home to PSG College of Technology, the city thrives
+        textile industry and home to The LNM Institue Of Technology, the city thrives
         as an educational and industrial hub. Beyond its urban sprawl lies a
         haven of natural beauty, with the Western Ghats offering picturesque
         landscapes and serene hill stations like Ooty.`}

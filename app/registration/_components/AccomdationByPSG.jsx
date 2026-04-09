@@ -7,13 +7,13 @@ export default function AccomdationByPSG() {
     <div>
       <div className=" flex flex-col space-y-3 px-7 text-xl ">
         <p>
-          PSG College Of Technology provides accomodation to all participants on
+          The LNM Institue Of Technology provides accomodation to all participants on
           campus, in student hostels. Food for breakfast, lunch and dinner can
           be availed at student dining halls at rates ₹43, ₹62 and ₹62
           respectively.
         </p>
         <p>
-          Speakers can accomdate at the PSG College of Technology Guest House
+          Speakers can accomdate at the The LNM Institue Of Technology Guest House
           which is located at 5 minutes walking distance from the conference
           venue at the rate of ₹2500.
         </p>

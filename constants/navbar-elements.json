@@ -18,51 +18,28 @@
   },
   {
     "name": "Invited Speakers",
-    "link": "/invitedspeakers",
-    "new": "Slides of Talk",
-    "newlink":"/invitedspeakers"
+    "link": "/invitedspeakers"
   },
+  
   {
-    "name": "Conference Schedule",
-    "link": "/conference-schedule",
-    "item": "CALDAM 2025 Conference Schedule.pdf"
-  },
-  {
-    "name": "Conference Registration",
+    "name": "Registration",
     "link": "/registration"
   },
   {
     "name": "Pre-Conference School",
-    "link": "/pre-conference-school",
-    "new": "Slides of Talk",
-    "newlink": "/pre-conference-school"
+    "link": "/pre-conference-school"
   },
-  {
-    "name": "Pre-Conference School Schedule",
-    "link": "/pre-conf-schedule",
-    "item": "Pre-Conference School Schedule.pdf"
-  },
+  
   {
     "name": "Venue",
     "link": "/venue"
   },
+ 
+  
   {
-    "name": "DAM Special Issue of CALDAM 2024",
-    "link": "/damspecialissue",
-    "item": "CALDAM 2024 DAM special issue writeup.docx.pdf"
-  },
-  {
-    "name":"Proceedings",
-    "link":"/proceedings",
-    "item":"https://link.springer.com/book/10.1007/978-3-031-83438-7"
-  },
-  {
-    "name":"Photos",
+    "name":"Gallery",
     "link":"photos",
     "item":"https://drive.google.com/drive/folders/1kbwsjY0EulOmKASoldrZQ1IHulwIB2p6?usp=sharing"
-  },
-  {
-    "name": "Condolence meeting in memory of Ajit Arvind Diwan",
-    "link": "/condolence"
   }
+ 
 ]

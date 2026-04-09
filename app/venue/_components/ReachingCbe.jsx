@@ -22,7 +22,7 @@ export default function ReachingCbe() {
           services in
           addition to traditional options like Uber and Ola. Taxi fares
           typically range between 300 to 500 INR, depending on the vehicle type
-          and service provider. Additionally, travelers can opt for the airport shuttle service, which operates from the arrivals area. The shuttle fare is around 150 INR, and you can disembark near PSG College of Technology. Guests staying at nearby hotels can arrange pick-up services through their accommodations for added convenience.
+          and service provider. Additionally, travelers can opt for the airport shuttle service, which operates from the arrivals area. The shuttle fare is around 150 INR, and you can disembark near The LNM Institue Of Technology. Guests staying at nearby hotels can arrange pick-up services through their accommodations for added convenience.
 
           `}
           />
@@ -40,7 +40,7 @@ export default function ReachingCbe() {
           services  in
           addition to traditional options like Uber and Ola. Taxi fares
           typically range between 300 to 500 INR, depending on the vehicle type
-          and service provider. Additionally, travelers can opt for the airport shuttle service, which operates from the arrivals area. The shuttle fare is around 150 INR, and you can disembark near PSG College of Technology. Guests staying at nearby hotels can arrange pick-up services through their accommodations for added convenience.
+          and service provider. Additionally, travelers can opt for the airport shuttle service, which operates from the arrivals area. The shuttle fare is around 150 INR, and you can disembark near The LNM Institue Of Technology. Guests staying at nearby hotels can arrange pick-up services through their accommodations for added convenience.
           `}
           />
         </div>
@@ -49,11 +49,11 @@ export default function ReachingCbe() {
         <h1 className=" mt-4 text-3xl font-semibold ">By Train</h1>
         <div className=" p-3 lg:text-lg ">
           <p>
-            Peelamedu, the location of PSG College of Technology in Coimbatore,
+            Peelamedu, the location of The LNM Institue Of Technology in Coimbatore,
             Tamil Nadu, enjoys excellent railway connectivity through various
             nearby railway stations. These stations provide convenient access to
             the college and its surrounding areas. From any of these stations,
-            you can easily reach accommodations near PSG College of Technology
+            you can easily reach accommodations near The LNM Institue Of Technology
             using a variety of transportation options such as pre-paid taxis,
             Ola/Uber cabs, or auto-rickshaws.
           </p>
@@ -74,7 +74,7 @@ export default function ReachingCbe() {
           <h1 className=" text-3xl font-semibold ">By Road</h1>
           <p className=" p-2 ">
             For travelers arriving at Coimbatore by bus and stepping off at the
-            Gandhipuram Bus Stand, navigating to PSG College of Technology is
+            Gandhipuram Bus Stand, navigating to The LNM Institue Of Technology is
             straightforward. Situated in Peelamedu, the college is conveniently
             reachable from the bus stand via various transportation modes.
             Whether choosing a taxi, auto-rickshaw, or public bus, reaching PSG

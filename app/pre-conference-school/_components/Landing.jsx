@@ -6,71 +6,129 @@ import { FaCalendar } from "react-icons/fa";
 import { AnimatePresence, motion } from "framer-motion";
 import BackgroundImage from "@/public/image2.png";
 import TextContraction from "@/components/Home/components/TextContraction";
-import { HiSpeakerWave } from "react-icons/hi2";
-import speak from "@/components/actions/speak";
 import Link from "next/link";
 import { RiArrowRightUpFill } from "react-icons/ri";
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1,
+      delayChildren: 0.2,
+    },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: "easeOut" },
+  },
+};
 
 function Landing() {
   return (
     <div
-      className="min-h-fit bg-cover bg-center lg:bg-left-top"
-      style={{
-        backgroundImage: `url(${BackgroundImage.src})`,
-      }}
+      className="relative min-h-screen w-full overflow-hidden bg-cover bg-center"
+      
     >
+      {/* Overlay - Strong for readability */}
+      <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/90 to-white/70 backdrop-blur-sm" />
+      <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-transparent to-white/50" />
+
       <AnimatePresence>
-        <div className="min-h-fit w-full bg-gradient-to-r from-white to-transparent p-8 transition-all max-lg:from-20% lg:via-white lg:p-14">
-          <h1 className="lg:mb-3 text-xl font-bold lg:text-4xl">
-            Indo-Spanish Pre-Conference School on Algorithms and Combinatorics
-          </h1>
-          <h1 className="mb-8 text-xl font-bold lg:text-4xl">
-            Jointly Organized with IIT Bhilai
-          </h1>
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
+          className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 py-20 sm:px-10 md:px-12 lg:px-20"
+        >
+          {/* Badge */}
+          <motion.div variants={itemVariants} className="mb-6">
+            <span className="inline-flex items-center rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-700 ring-1 ring-inset ring-blue-200">
+              <span className="mr-2 h-2 w-2 rounded-full bg-blue-600"></span>
+              Pre-Conference School 2025
+            </span>
+          </motion.div>
+
+          {/* Main Title */}
+          <motion.div variants={itemVariants} className="mb-6 max-w-4xl text-center">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight text-gray-900 sm:text-5xl md:text-6xl">
+              Indo-Spanish Pre-Conference School on Algorithms and Combinatorics
+            </h1>
+          </motion.div>
+
+          {/* Subtitle */}
+          <motion.div variants={itemVariants} className="mb-10 max-w-3xl text-center">
+            <h2 className="text-lg font-semibold text-gray-700 sm:text-xl md:text-2xl">
+              Jointly Organized with IIT Bhilai
+            </h2>
+          </motion.div>
+
+          {/* Metadata - Date & Location */}
           <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            className="mb-8 flex font-medium max-lg:flex-col max-lg:justify-center max-lg:space-y-4 lg:mb-14 lg:flex-row lg:items-center lg:space-x-10"
+            variants={itemVariants}
+            className="mb-12 flex max-w-3xl flex-col gap-6 sm:flex-row sm:gap-8 sm:justify-center text-center"
           >
-            <div className="flex flex-row items-center text-2xl">
-              <FaCalendar className="mr-4 inline text-2xl lg:text-4xl" />
-              <div className="inline">
-                <p>February 10 - 11 </p>
-                <p className="text-sm">2025</p>
+            {/* Date */}
+            <div className="flex flex-col items-center space-y-2">
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-orange-100">
+                <FaCalendar className="text-base text-orange-600" />
               </div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">
+                Date
+              </p>
+              <p className="text-sm font-medium text-gray-900">
+                February 10–11, 2025
+              </p>
+              <p className="text-xs text-gray-600">
+                2 Days of Learning
+              </p>
             </div>
-            <div className="hidden h-9 w-1 rounded-full bg-bluecolor lg:block"></div>
-            <div className="flex flex-row items-center text-2xl">
-              <BiSolidNavigation className="mr-4 inline text-2xl lg:text-4xl" />
-              <div className="inline">
-                <div className="group relative flex justify-center align-middle transition-all hover:-translate-y-1">
-                  <Link href="https://www.psgtech.edu/" target="_blank">
-                    <p className="text-blue-700">PSG College of Technology </p>
-                  </Link>
-                  <RiArrowRightUpFill className="absolute -right-8 top-2 group-hover:scale-110" />
-                </div>
-                <p className="text-sm">Coimbatore, Tamilnadu, India</p>
+
+            {/* Divider */}
+            <div className="hidden h-16 w-px bg-gray-300 sm:block"></div>
+
+            {/* Location */}
+            <div className="flex flex-col items-center space-y-2">
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100">
+                <BiSolidNavigation className="text-lg text-blue-700" />
               </div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">
+                Location
+              </p>
+              <Link
+                href="https://www.lnmiit.ac.in/"
+                target="_blank"
+                className="group inline-flex items-center text-sm font-medium text-gray-900 hover:text-blue-700 transition-colors"
+              >
+                The LNM Institute Of Technology
+                <RiArrowRightUpFill className="ml-1 h-3 w-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+              <p className="text-xs text-gray-600">
+                Coimbatore, Tamil Nadu, India
+              </p>
             </div>
           </motion.div>
+
+          {/* Description */}
           <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            className="mb-14 hidden max-w-[65%] font-medium lg:block lg:text-base xl:text-xl"
+            variants={itemVariants}
+            className="mb-12 max-w-3xl text-center"
           >
             <TextContraction
-              className="mb-8 font-medium max-lg:hidden"
-              contentStart="The school is being organized for PhD students and teachers in computer science and discrete mathematics during February 10 - 11, 2025 by the Department of Applied Mathematics and Computational Sciences, PSG College of Technology, India. The school is aimed at fulfilling two purposes"
-              contentRemaining="(i) as a pre-conference school for CALDAM 2025, (ii) as an Indo-Spanish School on Algorithms and Combinatorics."
+              className="text-base leading-relaxed text-gray-700 md:text-lg"
+              contentStart="The school is being organized for PhD students and teachers in computer science and discrete mathematics during February 10–11, 2025 by the Department of Applied Mathematics and Computational Sciences, The LNM Institute Of Technology, India. The school is aimed at fulfilling two purposes: "
+              contentRemaining="(i) as a pre-conference school for CALDAM 2025, and (ii) as an Indo-Spanish School on Algorithms and Combinatorics."
             />
           </motion.div>
 
-          <TextContraction
-            className="mb-8 font-medium lg:hidden"
-            contentStart="The school is being organized for PhD students and teachers in computer science and discrete mathematics during February 10 - 11, 2025 by the Department of Applied Mathematics and Computational Sciences, PSG College of Technology, India. The school is aimed at fulfilling two purposes"
-            contentRemaining="(i) as a pre-conference school for CALDAM 2025, (ii) as an Indo-Spanish School on Algorithms and Combinatorics."
-          />
-        </div>
+          
+        </motion.div>
       </AnimatePresence>
     </div>
   );

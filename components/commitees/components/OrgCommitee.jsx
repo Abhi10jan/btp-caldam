@@ -12,7 +12,7 @@ const OrgCommitee = ({ data }) => {
   const handleTooltip = (name, event) => {
     // Example tooltip content
     settooltipContent1(`Applied Mathematics and Computational Sciences,`);
-    settooltipContent2(`PSG College of Technology`);
+    settooltipContent2(`The LNM Institue Of Technology`);
     setTooltipPosition({ x: event.pageX, y: event.pageY });
     setShowTooltip(true);
   };
